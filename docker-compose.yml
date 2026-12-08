@@ -8,7 +8,7 @@ services:
       SECRET_KEY: "5d9349da7716b73b0815757b211ed4d9fab522317c1f7802c5e5bd051f342f80cdeaeae5195dc0b841ab4ef124c3d0bf3e92162b83bcea4a9506443c51adb827"
       GHUSER: "disagon01"
       GHBEARER: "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"
-      GENURL: "https://dce.654345.xyz:28881"
+      GENURL: "https://dce.654345.xyz"
       ZIP_PASSWORD: "932d8273f89d5f8feeec0872e1c59217ea559ede5e0e39f1b44883cf34b7b98d"
       GHBRANCH: "master"
       PROTOCOL: "https"
