@@ -9,7 +9,7 @@ services:
       GHUSER: "disagon01"
       GHBEARER: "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"
       GENURL: "https://dce.654345.xyz:28881"
-      ZIP_PASSWORD: "vison123"
+      ZIP_PASSWORD: "932d8273f89d5f8feeec0872e1c59217ea559ede5e0e39f1b44883cf34b7b98d"
       GHBRANCH: "master"
       PROTOCOL: "https"
       REPONAME: "dce"
